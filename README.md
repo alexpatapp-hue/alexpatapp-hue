@@ -22,6 +22,7 @@ Student builder from Dublin, Ireland. .
 ![Onshape](https://img.shields.io/badge/Onshape-0A66C2)
 ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-191919?logo=claude&logoColor=D97757)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white)
 
 ## 🔐 Security-minded
 Row-level security on everything, server-side roles, hashed device pairing codes, secrets kept out of client code.
