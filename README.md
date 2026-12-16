@@ -21,6 +21,7 @@ Student builder from Dublin, Ireland. .
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-F58220?logo=autodesk&logoColor=white)
 ![Onshape](https://img.shields.io/badge/Onshape-0A66C2)
 ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?logo=claude&logoColor=D97757)
 
 ## 🔐 Security-minded
 Row-level security on everything, server-side roles, hashed device pairing codes, secrets kept out of client code.
