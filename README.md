@@ -1,15 +1,8 @@
 # Hi, I'm Alex 👋
 
-Student builder from Dublin, Ireland. I write firmware, build full-stack apps, and design rockets and drones — working towards an Irish aerospace company.
+Student builder from Dublin, Ireland. .
 
 > 🔒 Most of my code lives in private repos — the contribution graph below includes that work.
-
-## 🚀 What I'm building
-- **NightSense** — contactless overnight breathing monitor: 60 GHz radar bed unit (ESP32) + custom BLE wearable (nRF52840), with a Supabase dashboard
-- **Osprey O-1** — 3D-printed tricopter tiltrotor VTOL with swappable payloads (ArduPlane QuadPlane)
-- **Kestrel K-1** — data-logging model rocket, first vehicle of the Genesis Programme
-- **ServiceOS** — React + Supabase app that runs my outdoor services business
-- **Powered 4 Passion** — I run the tech side of a PC-building company: site, order system, build lineup
 
 ## 🛠️ Toolbox
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
@@ -32,4 +25,3 @@ Student builder from Dublin, Ireland. I write firmware, build full-stack apps, a
 Row-level security on everything, server-side roles, hashed device pairing codes, secrets kept out of client code.
 
 ## 📫 Get in touch
-Open to Transition Year work experience in space, aviation and engineering (2027).
